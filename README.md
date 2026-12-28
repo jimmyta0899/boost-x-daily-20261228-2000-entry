@@ -1,6 +1,9 @@
 # boost-x-daily-20261228-2000-entry
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-000000)](https://make.fun/bounty/boost-x-daily-20261228-2000)
+[![make.fun](https://make.fun/badge/boost-x-daily-20261228-2000.svg)](https://make.fun/bounty/boost-x-daily-20261228-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261228-2000/jimmyta0899/boost-x-daily-20261228-2000-entry/rank.svg)](https://make.fun/bounty/boost-x-daily-20261228-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261228-2000/jimmyta0899/boost-x-daily-20261228-2000-entry/reward.svg)](https://make.fun/bounty/boost-x-daily-20261228-2000)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/jimmyta0899/boost-x-daily-20261228-2000-entry?style=social)](https://github.com/jimmyta0899/boost-x-daily-20261228-2000-entry)
 
